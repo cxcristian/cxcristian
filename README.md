@@ -1,12 +1,12 @@
-# 👋 Hey, soy Cristian
+# Hey, soy Cristian
 
-**Desarrollador de software** · Medellín, Colombia 🇨🇴
+**Desarrollador de software** · Medellín, Colombia
 
 Estudiante de Tecnólogo ADSO en el SENA, enfocado en construir productos reales desde el primer día. Me interesa la intersección entre arquitectura de software e inteligencia artificial — no solo integrar APIs de IA, sino diseñar sistemas donde la IA sea una pieza estructural del producto.
 
 ---
 
-## 🚀 Proyectos activos
+## ✦ Proyectos activos
 
 ### **Nozbo** — *SaaS · EdTech · Colombia*
 
@@ -28,20 +28,20 @@ Plataforma SaaS legal con autenticación, rutas protegidas y módulo de pagos. P
 
 ---
 
-## 🛠️ Stack
+## ✦ Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6B6B?logo=langchain)
-![LLM integration](https://img.shields.io/badge/LLM%20Integration-4A90D9?logo=openai)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?logo=robotframework)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-D87638?logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
 
 ---
 
-## 📌 Actualmente
+## ✦ Actualmente
 
 → Finalizando el MVP de Nozbo y preparando piloto con instituciones reales
 → Explorando arquitecturas multi-agente y patrones de integración de LLMs
@@ -49,4 +49,4 @@ Plataforma SaaS legal con autenticación, rutas protegidas y módulo de pagos. P
 
 ---
 
-📧 cristiandavid3d@gmail.com  ·  🇨🇴 Medellín  ·  🇬🇧 English B1
+✉ cristiandavid3d@gmail.com  |  ⚑ Medellín, Colombia  |  🌐 English B1
